@@ -1,0 +1,386 @@
+{
+  "aleatorio": [
+    {
+      "n": 500,
+      "m": 1250,
+      "arquivo": "aleatorio-500.dat",
+      "tempo_gerar": 4.271670341491699,
+      "tempo_total_exec": 0.34568190574645996,
+      "dijkstra": {
+        "custo": 64099.0,
+        "tempo": 0.002
+      },
+      "duan": {
+        "custo": 64099.0,
+        "tempo": 0.005
+      },
+      "bellman_ford": {
+        "custo": 64099.0,
+        "tempo": 0.26
+      }
+    },
+    {
+      "n": 1000,
+      "m": 4946,
+      "arquivo": "aleatorio-1000.dat",
+      "tempo_gerar": 2.2222485542297363,
+      "tempo_total_exec": 1.6249346733093262,
+      "dijkstra": {
+        "custo": 72765.0,
+        "tempo": 0.006
+      },
+      "duan": {
+        "custo": 72765.0,
+        "tempo": 0.019
+      },
+      "bellman_ford": {
+        "custo": 72765.0,
+        "tempo": 1.525
+      }
+    },
+    {
+      "n": 1500,
+      "m": 11098,
+      "arquivo": "aleatorio-1500.dat",
+      "tempo_gerar": 1.4100282192230225,
+      "tempo_total_exec": 5.223292827606201,
+      "dijkstra": {
+        "custo": 85440.0,
+        "tempo": 0.015
+      },
+      "duan": {
+        "custo": 85440.0,
+        "tempo": 0.041
+      },
+      "bellman_ford": {
+        "custo": 85440.0,
+        "tempo": 4.991
+      }
+    },
+    {
+      "n": 2000,
+      "m": 19864,
+      "arquivo": "aleatorio-2000.dat",
+      "tempo_gerar": 1.2709987163543701,
+      "tempo_total_exec": 11.837913274765015,
+      "dijkstra": {
+        "custo": 97380.0,
+        "tempo": 0.022
+      },
+      "duan": {
+        "custo": 97380.0,
+        "tempo": 0.036
+      },
+      "bellman_ford": {
+        "custo": 97380.0,
+        "tempo": 11.691
+      }
+    },
+    {
+      "n": 2500,
+      "m": 31218,
+      "arquivo": "aleatorio-2500.dat",
+      "tempo_gerar": 4.311183929443359,
+      "tempo_total_exec": 33.89514446258545,
+      "dijkstra": {
+        "custo": 88641.0,
+        "tempo": 0.029
+      },
+      "duan": {
+        "custo": 88641.0,
+        "tempo": 0.07
+      },
+      "bellman_ford": {
+        "custo": 88641.0,
+        "tempo": 33.667
+      }
+    },
+    {
+      "n": 3000,
+      "m": 44814,
+      "arquivo": "aleatorio-3000.dat",
+      "tempo_gerar": 2.007256031036377,
+      "tempo_total_exec": 51.44755244255066,
+      "dijkstra": {
+        "custo": 97269.0,
+        "tempo": 0.05
+      },
+      "duan": {
+        "custo": 97269.0,
+        "tempo": 0.096
+      },
+      "bellman_ford": {
+        "custo": 97269.0,
+        "tempo": 51.157
+      }
+    },
+    {
+      "n": 3500,
+      "m": 61080,
+      "arquivo": "aleatorio-3500.dat",
+      "tempo_gerar": 3.2954680919647217,
+      "tempo_total_exec": 65.64112615585327,
+      "dijkstra": {
+        "custo": 94973.0,
+        "tempo": 0.064
+      },
+      "duan": {
+        "custo": 94973.0,
+        "tempo": 0.183
+      },
+      "bellman_ford": {
+        "custo": 94973.0,
+        "tempo": 65.19
+      }
+    },
+    {
+      "n": 4000,
+      "m": 80433,
+      "arquivo": "aleatorio-4000.dat",
+      "tempo_gerar": 5.447261810302734,
+      "tempo_total_exec": 122.85392212867737,
+      "dijkstra": {
+        "custo": 112235.0,
+        "tempo": 0.076
+      },
+      "duan": {
+        "custo": 112235.0,
+        "tempo": 0.165
+      },
+      "bellman_ford": {
+        "custo": 112235.0,
+        "tempo": 122.264
+      }
+    },
+    {
+      "n": 4500,
+      "m": 101061,
+      "arquivo": "aleatorio-4500.dat",
+      "tempo_gerar": 3.691066026687622,
+      "tempo_total_exec": 167.80322408676147,
+      "dijkstra": {
+        "custo": 95651.0,
+        "tempo": 0.11
+      },
+      "duan": {
+        "custo": 95651.0,
+        "tempo": 0.217
+      },
+      "bellman_ford": {
+        "custo": 95651.0,
+        "tempo": 167.196
+      }
+    },
+    {
+      "n": 5000,
+      "m": 124984,
+      "arquivo": "aleatorio-5000.dat",
+      "tempo_gerar": 4.239624977111816,
+      "tempo_total_exec": 215.28273558616638,
+      "dijkstra": {
+        "custo": 116175.0,
+        "tempo": 0.135
+      },
+      "duan": {
+        "custo": 116175.0,
+        "tempo": 0.285
+      },
+      "bellman_ford": {
+        "custo": 116175.0,
+        "tempo": 214.514
+      }
+    }
+  ],
+  "denso": [
+    {
+      "n": 500,
+      "m": 87139,
+      "arquivo": "denso-500.dat",
+      "tempo_gerar": 1.5651757717132568,
+      "tempo_total_exec": 0.7542626857757568,
+      "dijkstra": {
+        "custo": 2379.0,
+        "tempo": 0.003
+      },
+      "duan": {
+        "custo": 2379.0,
+        "tempo": 0.006
+      },
+      "bellman_ford": {
+        "custo": 2379.0,
+        "tempo": 0.585
+      }
+    },
+    {
+      "n": 700,
+      "m": 171509,
+      "arquivo": "denso-700.dat",
+      "tempo_gerar": 1.8446106910705566,
+      "tempo_total_exec": 1.8811194896697998,
+      "dijkstra": {
+        "custo": 3020.0,
+        "tempo": 0.005
+      },
+      "duan": {
+        "custo": 3020.0,
+        "tempo": 0.012
+      },
+      "bellman_ford": {
+        "custo": 3020.0,
+        "tempo": 1.629
+      }
+    },
+    {
+      "n": 900,
+      "m": 283024,
+      "arquivo": "denso-900.dat",
+      "tempo_gerar": 2.7785768508911133,
+      "tempo_total_exec": 4.66223669052124,
+      "dijkstra": {
+        "custo": 3343.0,
+        "tempo": 0.008
+      },
+      "duan": {
+        "custo": 3343.0,
+        "tempo": 0.016
+      },
+      "bellman_ford": {
+        "custo": 3343.0,
+        "tempo": 4.203
+      }
+    },
+    {
+      "n": 1100,
+      "m": 423127,
+      "arquivo": "denso-1100.dat",
+      "tempo_gerar": 3.496055841445923,
+      "tempo_total_exec": 7.400771141052246,
+      "dijkstra": {
+        "custo": 3994.0,
+        "tempo": 0.013
+      },
+      "duan": {
+        "custo": 3994.0,
+        "tempo": 0.026
+      },
+      "bellman_ford": {
+        "custo": 3994.0,
+        "tempo": 6.832
+      }
+    },
+    {
+      "n": 1300,
+      "m": 590848,
+      "arquivo": "denso-1300.dat",
+      "tempo_gerar": 4.7496466636657715,
+      "tempo_total_exec": 12.734782934188843,
+      "dijkstra": {
+        "custo": 4428.0,
+        "tempo": 0.016
+      },
+      "duan": {
+        "custo": 4428.0,
+        "tempo": 0.033
+      },
+      "bellman_ford": {
+        "custo": 4428.0,
+        "tempo": 11.941
+      }
+    },
+    {
+      "n": 1500,
+      "m": 787362,
+      "arquivo": "denso-1500.dat",
+      "tempo_gerar": 11.460124254226685,
+      "tempo_total_exec": 17.291754007339478,
+      "dijkstra": {
+        "custo": 4980.0,
+        "tempo": 0.024
+      },
+      "duan": {
+        "custo": 4980.0,
+        "tempo": 0.042
+      },
+      "bellman_ford": {
+        "custo": 4980.0,
+        "tempo": 16.206
+      }
+    },
+    {
+      "n": 1700,
+      "m": 1010134,
+      "arquivo": "denso-1700.dat",
+      "tempo_gerar": 11.05205774307251,
+      "tempo_total_exec": 38.69688057899475,
+      "dijkstra": {
+        "custo": 5065.0,
+        "tempo": 0.027
+      },
+      "duan": {
+        "custo": 5065.0,
+        "tempo": 0.049
+      },
+      "bellman_ford": {
+        "custo": 5065.0,
+        "tempo": 37.174
+      }
+    },
+    {
+      "n": 1900,
+      "m": 1263821,
+      "arquivo": "denso-1900.dat",
+      "tempo_gerar": 11.104560613632202,
+      "tempo_total_exec": 50.9629340171814,
+      "dijkstra": {
+        "custo": 6355.0,
+        "tempo": 0.04
+      },
+      "duan": {
+        "custo": 6355.0,
+        "tempo": 0.087
+      },
+      "bellman_ford": {
+        "custo": 6355.0,
+        "tempo": 48.598
+      }
+    },
+    {
+      "n": 2100,
+      "m": 1541005,
+      "arquivo": "denso-2100.dat",
+      "tempo_gerar": 28.959705114364624,
+      "tempo_total_exec": 66.24810838699341,
+      "dijkstra": {
+        "custo": 6509.0,
+        "tempo": 0.041
+      },
+      "duan": {
+        "custo": 6509.0,
+        "tempo": 0.053
+      },
+      "bellman_ford": {
+        "custo": 6509.0,
+        "tempo": 63.559
+      }
+    },
+    {
+      "n": 2500,
+      "m": 2187055,
+      "arquivo": "denso-2500.dat",
+      "tempo_gerar": 47.41648888587952,
+      "tempo_total_exec": 106.07202315330505,
+      "dijkstra": {
+        "custo": 7453.0,
+        "tempo": 0.059
+      },
+      "duan": {
+        "custo": 7453.0,
+        "tempo": 0.134
+      },
+      "bellman_ford": {
+        "custo": 7453.0,
+        "tempo": 102.068
+      }
+    }
+  ]
+}

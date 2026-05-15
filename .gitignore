@@ -1,0 +1,11 @@
+# Artefatos de compilação
+*.o
+*.exe
+base
+
+# Instâncias geradas (regeneráveis via run_experiments.py)
+output/
+
+# Sistema
+.DS_Store
+Thumbs.db
